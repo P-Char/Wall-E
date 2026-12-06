@@ -1,6 +1,6 @@
 Auteurs
 
-Projet réalisé par l'équipe 9 composée de:
+Projet réalisé par:
 
     SMIDTS Matthias
     PEREIRA CORTES Charles
