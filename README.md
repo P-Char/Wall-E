@@ -108,7 +108,6 @@ The application is then available at **http://127.0.0.1:8000/**.
 ```
 wall-e/
   manage.py
-  requirements.txt
   walle/                Project configuration (settings, urls)
   zones/                Users' zones
   robots/               Scout and repair robots
