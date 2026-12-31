@@ -122,12 +122,12 @@ wall-e/
 
 <!-- TO DO: names of the 4 members -->
 
-| Member | Role |
-|---|---|
-| Charles Pereira Cortes | <!-- role --> |
-| <!-- name --> | <!-- role --> |
-| <!-- name --> | <!-- role --> |
-| <!-- name --> | <!-- role --> |
+| Member | 
+|---|
+| Charles Pereira Cortes | 
+| Matthias Smidts |
+| Jason Dang | 
+| Adel El Sing |
 
 ---
 
